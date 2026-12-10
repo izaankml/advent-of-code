@@ -1,4 +1,4 @@
 input.txt
-example.txt
+example*.txt
 *_puzzle.md
 *.pyc
